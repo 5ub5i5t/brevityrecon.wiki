@@ -11,6 +11,7 @@ You will need to create a secret in AWS Secrets Manager for:
 
 `brevity-aws-recon` (json)
 * This is to be able to setup AWS resources, so you need to create an AWS Access Key/Secret.
+
 json body should include:
 `AWS_ACCESS_KEY_ID`
 `AWS_SECRET_ACCESS_KEY`
