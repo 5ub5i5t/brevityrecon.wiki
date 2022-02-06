@@ -25,3 +25,13 @@ Once you have Cloud9 setup you can clone this repo for the next steps.
 In Cloud9 environment clone with this repo with:
 
 `git clone https://github.com/JonHInfoSec/brevityrecon.git`
+
+Install boto3
+`pip install boto3`
+`pip install docker`
+
+cd `/home/ec2-user/environment/brevityrecon/scripts`
+
+`python docker2ecr.py`
+
+
