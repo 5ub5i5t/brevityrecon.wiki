@@ -11,3 +11,17 @@ Make sure to read through the original documentation on the "Brevity In Motion" 
 [Bug Bounty Cloud Automation at Scale](https://www.brevityinmotion.com/bug-bounties-cloud-automation-at-scale/)
 
 [AWS Step Functions to accelerate bug bounty recon workflows](https://www.brevityinmotion.com/aws-step-functions-to-accelerate-bug-bounty-recon-workflows/)
+
+## Manual AWS Setup
+
+### Create a new user in IAM
+Make sure you aren't using the AWS "root" account for any development work. Create a new user to use instead.
+
+### AWS Cloud9
+Cloud9 IDE was originally used for the development process of brevityrecon. If you do not want to have to change the path in a lot of the brevityrecon scripts, then you will want to setup a Cloud9 environment as well. Using a Cloud9 environment will give you the proper "/home/ec2-user/environment" path that is in the brevityrecon scripts.
+
+Once you have Cloud9 setup you can clone this repo for the next steps.
+
+In Cloud9 environment clone with this repo with:
+
+`git clone https://github.com/JonHInfoSec/brevityrecon.git`
