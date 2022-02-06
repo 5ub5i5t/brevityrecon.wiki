@@ -6,6 +6,7 @@ brevityrecon > lambdas >
 [lambda_function_brevity-droplet.py](https://github.com/JonHInfoSec/brevityrecon/blob/main/lambdas/lambda_function_brevity-droplet.py)
 
 You will need to create a secret in AWS Secrets Manager for:
+
 `digitalocean` (SecureString)
 * This is for a DigitalOcean API key
 
