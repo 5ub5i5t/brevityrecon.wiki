@@ -34,3 +34,6 @@ cd `/home/ec2-user/environment/brevityrecon/`
 
 You might need to create a new "brevity-infra" folder and copy all of the "lambdas" and "lib" into that folder before running the scripts (.sh). 
 
+You might also want to update all of the "python3.7" to the latest version of python. Right now it is "python3.9".
+
+You will also need to create your own IAM roles, S3 buckets, etc. that are listed in the .sh files.
