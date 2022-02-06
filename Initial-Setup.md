@@ -1,4 +1,4 @@
-# Initial Setup
+# Summary
 There are a lot of different ways and steps required to get brevityrecon setup and working.
 
 The current process is quite manual and requires using various .sh scripts and manually creating the AWS infrastructure.
