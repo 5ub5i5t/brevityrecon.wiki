@@ -6,6 +6,7 @@ The current version of brevityrecon requires some manual setup to get AWS Lambda
 
 ### brevityrecon > scripts > ###
 `layer-brevity-all.sh`
+
 [layer-brevity-all.sh](https://github.com/JonHInfoSec/brevityrecon/blob/main/scripts/layer-brevity-all.sh)
 * pip install requests
 * pip install requests
