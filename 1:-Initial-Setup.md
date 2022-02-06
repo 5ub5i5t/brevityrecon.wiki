@@ -30,8 +30,7 @@ Install boto3
 `pip install boto3`
 `pip install docker`
 
-cd `/home/ec2-user/environment/brevityrecon/scripts`
+cd `/home/ec2-user/environment/brevityrecon/`
 
-`python docker2ecr.py`
-
+You might need to create a new "brevity-infra" folder and copy all of the "lambdas" and "lib" into that folder before running the scripts (.sh). 
 
