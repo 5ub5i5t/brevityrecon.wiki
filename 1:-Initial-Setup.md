@@ -22,6 +22,12 @@ Cloud9 IDE was originally used for the development process of brevityrecon. If y
 
 Once you have Cloud9 setup you can clone this repo for the next steps.
 
+** ALTERNATIVELY **
+You could also build a local image of the "Amazon Linux" environment instead of using Cloud9.
+[Amazon Linux 2 Virtual Machine Download](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/amazon-linux-2-virtual-machine.html#amazon-linux-2-virtual-machine-download)
+
+---
+
 In Cloud9 environment clone with this repo with:
 
 `git clone https://github.com/JonHInfoSec/brevityrecon.git`
